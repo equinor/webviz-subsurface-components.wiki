@@ -35,4 +35,67 @@ Epic [#251](https://github.com/equinor/webviz-subsurface-components/issues/251)
     - Scatterplot, heatmap, column chart etc
 * ...
 
+# Technology choices
+
+## Comparison between [Leaflet](https://leafletjs.com/) and [DeckGL](https://deck.gl/)
+### Notes:
+* The comparison is somewhat biased towards DeckGL since lately I've been looking more into it.
+* It's not really comparing apples to apples since Leaflet is marketed as a library for interactive maps,
+while DeckGL is marketed as a more generic layered data analysis platform with more features for map visualizations.
+* Whichever technology we end up choosing, we will probably have to develop most of the layers ourselves anyway.
+
+### [Leaflet](https://leafletjs.com/):
+* Pros
+  - MIT License
+  - Already used in Equinor
+  - More widely used
+  - Loads of plugins, [listed on their website](https://leafletjs.com/plugins.html)
+    Though many of them are not actively developed
+  - Easy to extend
+* Cons
+  - Not very active development
+    Last commit, on the 10th of Jan, the one before that on the 13th of December.
+  - Based on HTML5/CSS, not WebGL
+    Can have WebGL Layers
+  - No official react component
+* Other notes
+  - Not backed by a company, mainly supported by the community
+
+
+### [DeckGL](https://deck.gl/):
+* Pros
+  - MIT License
+  - Actively developed
+    16 commits on the 17th of Jan, another 16 on the 10th.
+  - Based on WebGL
+  - Officially supported React component
+  - [JSON format for specifying maps](https://deck.gl/playground/)
+  - Official Python bindings ([PyDeck](https://pydeck.gl/))
+  - Easy to extend with custom layers
+  - Layers for charts (scatterplots, heatmaps etc)
+* Cons
+  - Not a lot of plugins, no easy way or discovering plugins
+  - Newer, so less used
+    This means fewer examples/answers/discussions
+  - Although not dependent on MapBox, it is the best supported basemap provider.
+* Other notes
+  - Backed by Uber, part of the [Urban Computing Foundation](https://uc.foundation/)
+  - Other related products made by Uber:
+    - [luma.gl](https://luma.gl/)
+      > High-performance toolkit for WebGL-based data visualization.
+      Used by deck.gl
+    - [loaders.gl](https://loaders.gl/)
+      > Loaders for BigData visualization
+      e.g. NPY, Arrow, GLTF etc.
+      Used by deck.gl
+    - [nebula.gl](https://nebula.gl/)
+      > High-Performance, 3D-enabled GeoJSON editing deck.gl and React
+      Can be used with DeckGL for line and polygon editing
+    - [kepler.gl](https://kepler.gl/)
+      > Geospatial analysis tool for large-scale data sets.
+      Uses deck.gl
+  - There's some research paper on using DeckGL as a subsurface map visualization tool: https://ui.adsabs.harvard.edu/abs/2018EGUGA..2019060K/abstract
+
+
+
 ...
