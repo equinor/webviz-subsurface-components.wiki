@@ -33,7 +33,10 @@ Epic [#251](https://github.com/equinor/webviz-subsurface-components/issues/251)
     - Send selected information back to the backend
   - Charts at certain positions on the map, aggregating data (?)
     - Scatterplot, heatmap, column chart etc
-* ...
+  - Update/add/remove individual layers (guess this is handled by React/Redux state)?
+* Interactivity
+  - Synchronize zoom and position in multiple map components
+  - Synchronize mouse cursor in multiple map components
 
 # Technology choices
 
