@@ -72,6 +72,7 @@ while DeckGL is marketed as a more generic layered data analysis platform with m
   - [JSON format for specifying maps](https://deck.gl/playground/)
   - Official Python bindings ([PyDeck](https://pydeck.gl/))
   - Easy to extend with custom layers
+  - Better out-of-the-box support for 3D data
   - Layers for charts (scatterplots, heatmaps etc)
 * Cons
   - Not a lot of plugins, no easy way or discovering plugins
