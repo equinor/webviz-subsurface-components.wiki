@@ -14,7 +14,7 @@ Drawing order supported, Discrete and scalar logs, color table support transpare
 * Well symbol placed at top, bottom, @MD 
 * Pie charts 
 * Time interval selector for map aka Completion component (Discussion for trajectory, log)
-##MS3
+## MS3
 * Multiple log tracks, trajectory track 
 * Fault polygons filled and hanging wall footwall symbols 
 ##MS4
