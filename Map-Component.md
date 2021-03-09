@@ -10,15 +10,20 @@ Epic [#251](https://github.com/equinor/webviz-subsurface-components/issues/251)
 ## MS2
 * Well logs or completions color the trajectory (line), 
 Drawing order supported, Discrete and scalar logs, color table support transparency 
-* Well name follow trajectory, printed every X MD meters, from MD to MD 
 * Depth thickmark (major, minor) with label on trajectory line or at angle 
-* Well symbol placed at top, bottom, @MD 
-* Pie charts 
-* Time interval selector for map aka Completion component (Discussion for trajectory, log)
+* Well name and symbol placed at top, bottom, @MD 
+* Pie charts for Production rates and other
+* Realisation selector, avg, sum, etc as backend support.
 * Well name, MD, TVD readout 
+* Color scale selector, editor (shared component)
+* Backend map service (performance optimized support level of detail, tiling etc...)
+
+NB: After MS2 suggest to consider starting other components like Intersection component 
 ## MS3
 * Multiple log tracks, trajectory track 
 * Fault polygons filled and hanging wall footwall symbols 
+* Well name follow trajectory, printed every X MD meters, from MD to MD 
+* Time selector for map as backend support
 ##MS4
 * Display log tracks for near vertical wells, positioned @X,Y, From MD to MD, track scaling, Depth scaling 
 
