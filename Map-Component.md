@@ -7,6 +7,7 @@ Epic [#251](https://github.com/equinor/webviz-subsurface-components/issues/251)
 * Well trajectories colored lines, line with specified with  
 * Drawing Polylines (User edit)
 * X,Y and property readout 
+* Investigate using Deck GL for intersection 
 ## MS2
 * Well logs or completions color the trajectory (line), 
 Drawing order supported, Discrete and scalar logs, color table support transparency 
@@ -18,7 +19,7 @@ Drawing order supported, Discrete and scalar logs, color table support transpare
 * Color scale selector, editor (shared component)
 * Backend map service (performance optimized support level of detail, tiling etc...)
 
-**NB: After MS2 suggest to consider starting other components like Intersection component**
+
 
 ## MS3
 * Multiple log tracks, trajectory track 
