@@ -1,13 +1,14 @@
 Welcome to the webviz-subsurface-components wiki!
 
-Suggested milestones for map component
-MS1
+# Suggested milestones for map component
+
+## # MS1 (similar features as Leaflet map component) 
 * Property map 
 * Z layer shading 
 * Well trajectories colored, line with specified  
 * Polygons filled or not filled
 
-MS2
+## # MS2
 * Well logs or completions color the trajectory (line), 
 Drawing order supported, Discrete and scalar logs, color table support transparency 
 * Well name follow trajectory, printed every X MD meters, from MD to MD 
