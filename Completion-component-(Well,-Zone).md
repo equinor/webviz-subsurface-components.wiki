@@ -1,1 +1,20 @@
-s
+# Introduction and history: 
+This component was first designed to be a Reservoir engineering tool for investigating which zones in wich wells where perforated at which time.
+User story: As reservoir engineer I like to get an overview of which zones in which wells are producing when.
+In addition I also like to display kH per zone per well in order to get an indication of the productivity index 
+(Productivity index is proportional to kH, k = permeability, h = net thickness)
+
+For an ensemble of models the Perforation per well per zone is an calculation of percentage of realizations/runs where that well/zone which are perforated in the user selected time interval. 
+For kH the value will be average of kH for the realizations/runs for that well/zone.
+In BigLoop or FMU the perforation information is taken from the input files (COMPDAT) to simulator alternatively from geological modelling software.
+The ECL2DF library can be used to extract data from the input files (COMPDAT) to simulator (https://github.com/equinor/ecl2df, 
+documentation https://equinor.github.io/ecl2df/) 
+
+There may be many other use cases for the Completion component as both geophysics and geology have several use cases for displaying 
+well zone information for both one model and an ensemble of models.
+
+
+
+
+
+
