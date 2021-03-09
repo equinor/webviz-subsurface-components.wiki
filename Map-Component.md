@@ -7,26 +7,27 @@ Epic [#251](https://github.com/equinor/webviz-subsurface-components/issues/251)
 * Well trajectories colored lines, line with specified with  
 * Drawing Polylines (User edit)
 * X,Y and property readout 
-* Investigate using Deck GL for intersection 
+
+
 ## MS2
 * Well logs or completions color the trajectory (line), 
 Drawing order supported, Discrete and scalar logs, color table support transparency 
 * Depth thickmark (major, minor) with label on trajectory line or at angle 
 * Well name and symbol placed at top, bottom, @MD 
 * Pie charts for Production rates and other
-* Realisation selector, avg, sum, etc as backend support.
-* Well name, MD, TVD readout 
+* Well name, MD, TVD, X, Y readout
+
+## MS3
+* Realisation selector, avg, sum, etc as backend support (should be generic shared component)
 * Color scale selector, editor (shared component)
 * Backend map service (performance optimized support level of detail, tiling etc...)
 
-
-
-## MS3
+## MS4
 * Multiple log tracks, trajectory track 
 * Fault polygons filled and hanging wall footwall symbols 
 * Well name follow trajectory, printed every X MD meters, from MD to MD 
 * Time selector for map as backend support
-##MS4
+##MS5
 * Display log tracks for near vertical wells, positioned @X,Y, From MD to MD, track scaling, Depth scaling 
 
 
