@@ -6,6 +6,7 @@ MS1
 * Z layer shading 
 * Well trajectories colored, line with specified  
 * Polygons filled or not filled
+
 MS2
 * Well logs or completions color the trajectory (line), 
 Drawing order supported, Discrete and scalar logs, color table support transparency 
