@@ -1,5 +1,6 @@
 # Introduction
-Epic [#251](https://github.com/equinor/webviz-subsurface-components/issues/251)
+Link to Github Epic [#251](https://github.com/equinor/webviz-subsurface-components/issues/251)
+
 # Suggested milestones for map component
 ## MS1 (similar features as Leaflet map component) 
 * Property maps, drawing order, transparency
