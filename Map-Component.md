@@ -18,7 +18,7 @@ Drawing order supported, Discrete and scalar logs, color table support transpare
 * Color scale selector, editor (shared component)
 * Backend map service (performance optimized support level of detail, tiling etc...)
 
-**NB: After MS2 suggest to consider starting other components like Intersection component **
+** NB: After MS2 suggest to consider starting other components like Intersection component **
 
 ## MS3
 * Multiple log tracks, trajectory track 
