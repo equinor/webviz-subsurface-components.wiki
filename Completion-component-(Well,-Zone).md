@@ -15,13 +15,17 @@ There may be many other use cases for the Completion component as both geophysic
 well zone information for both one model and an ensemble of models.
 
 # MS1
+* Tickness of line for given well zone indicate percentage of perforation status 
 * well selector 
 * Well sorting
 * Time interval selector and choosing at state start/at end/average/maximum
-* 
+* Zone filter/selector
+* Tooltip for mouse over on a given well/zone 
+
 # MS2
 * filter or Select attribute
-* 
+* Change color for completion (Color for open, color for closed, color for not perforated)
+* Decide options for using with, colour, sparkline/logline
 
 
 
