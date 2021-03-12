@@ -31,7 +31,7 @@ Assumptions:
 * Horizons for an ensemble (many runs/realizations) 
 * Seismic cross section for one run/realization, with run selector 
 * Grid properties with time slider for one run/realisation with run selector 
-- MD thickmarks along well 
+* MD thickmarks along well 
 
 # MS3
 * Grid properties shown between predicted depth Horizons 
