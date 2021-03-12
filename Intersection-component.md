@@ -27,7 +27,7 @@ To story board:
 
 # MS3
 * Grid properties shown between predicted depth Horizons 
-# Cross section with two way time for Horizons and for wells (require Time depth table for trajectory)
+* Cross section with two way time for Horizons and for wells (require Time depth table for trajectory)
 
 
 
