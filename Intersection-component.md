@@ -12,18 +12,26 @@ To story board:
 * As geoscientist I like to see a seismic cube in the background and/or a 3D grid parameter in the background for a given run/realization 
 
 # Milestones: 
+Assumptions:
+* Intersection definition is done upfront as polyline (series of X,Y) from a well trajectory or any other dataobject
+* In a addition to Polyline there is z min z max 
+* Well trajectory projected on intersection is given by Trajectory Z for each intersection pillar
+
 
 ## MS1
-* Investigate the use of Deck GL (same component as Map component) 
-* Well intersection with Predicted depth from faulted or not faulted horizons
-* Prediction error (1 standard deviation) for each Horizon (HUM in prediction mode output)
-* Well markers 
+* Investigate the use of Deck GL or use https://equinor.github.io/esv-intersection/storybook/master/?path=/story/complete-example--intersection
+* Depth line from faulted or not faulted horizons with selected color
+* Fill between horizon lines according to Stratigraphy colors 
+* Prediction error (1 standard deviation) as dashed line for each Horizon (HUM in prediction mode output)
+* Well markers as circles
 * Zonelog 
+* TVD and 
 
 ## MS2
 * Horizons for an ensemble (many runs/realizations) 
 * Seismic cross section for one run/realization, with run selector 
 * Grid properties with time slider for one run/realisation with run selector 
+- MD thickmarks along well 
 
 # MS3
 * Grid properties shown between predicted depth Horizons 
