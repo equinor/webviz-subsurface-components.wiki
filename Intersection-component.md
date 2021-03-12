@@ -14,10 +14,10 @@ To story board:
 # Milestones: 
 
 ## MS1
-
+* Investigate the use of Deck GL (same component as Map component) 
 
 ## MS2
-
+* 
 
 
 
