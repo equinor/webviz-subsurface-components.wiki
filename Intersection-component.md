@@ -14,11 +14,7 @@ To story board:
 # Milestones: 
 
 ## MS1
-* Percentage of well/Zone perforated as Basic thickness for each well/Zone shown as thickness of black line
-* Well selector or filtering
-* Well ordering 
-* Time interval selector
-* Average kH for ensemble as thickness of line or line color (Yue ??)
+
 
 ## MS2
 
