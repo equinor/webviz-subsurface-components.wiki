@@ -17,3 +17,4 @@ https://app.zenhub.com/workspaces/webviz-6049d14351dcf3001bbb6fd1/board
    * Schema for input data
 * Use typescript and linting, trigger in CI
 * Create or update dash example (using example data)
+* Updated changelog
