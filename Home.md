@@ -15,6 +15,7 @@ https://app.zenhub.com/workspaces/webviz-6049d14351dcf3001bbb6fd1/board
 * Testing
    * Automatic testing, part of CI
    * Schema for input data
+   * Performance testing (real and synthetic data)
 * Use typescript and linting, trigger in CI
 * Create or update dash example (using example data)
 * Updated changelog
