@@ -25,7 +25,8 @@ well zone information for both one model and an ensemble of models.
 ![](https://github.com/equinor/webviz-subsurface-components/blob/master/src/lib/components/WellCompletions/doc/well_completions.PNG)
 
 # MS2
-* filter or Select attribute
+* Display KH values
+* Filter or Select attribute
 * Change color for completion (Color for open, color for closed, color for not perforated)
 * Decide options for using with, colour, sparkline/logline
 
