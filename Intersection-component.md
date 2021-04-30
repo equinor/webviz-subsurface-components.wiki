@@ -14,19 +14,19 @@ To story board:
 
 # Milestones: 
 Assumptions:
-* Intersection definition is done upfront as polyline (series of X,Y) from a well trajectory or any other dataobject
+* Intersection definition is done upfront in map component as polyline (series of X,Y) from a well trajectory or any other dataobject
 * In a addition to Polyline there is z min z max 
-* Well trajectory projected on intersection is given by Trajectory Z for each intersection pillar
+* Intersection may consist partly by digitization anywhere on map by user and partly by selecting trajectories 
 
 
 ## MS1
 * Investigate the use of Deck GL or use https://equinor.github.io/esv-intersection/storybook/master/?path=/story/complete-example--intersection
-* Depth line from faulted or not faulted horizons with selected color
-* Fill between horizon lines according to Stratigraphy colors 
-* Prediction error (1 standard deviation) as dashed line for each Horizon (HUM in prediction mode output)
+* Link the map digitization of intersection with intersection component 
+Draw on intersection
+* Depth line from ensemble of faulted or not faulted horizons with selected color
+* Depth line with Prediction error shadow as dashed line for each Horizon (HUM in prediction mode output)
 * Well markers as circles
 * Zonelog 
-* TVD and 
 
 ## MS2
 * Horizons for an ensemble (many runs/realizations) 
