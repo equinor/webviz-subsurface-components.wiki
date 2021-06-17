@@ -22,7 +22,7 @@ well zone information for both one model and an ensemble of models.
 * Zone filter/selector
 * Tooltip for mouseover on a given well/zone 
 
-![](https://github.com/equinor/webviz-subsurface-components/blob/master/src/lib/components/WellCompletions/doc/well_completions.PNG)
+![](https://github.com/equinor/webviz-subsurface-components/blob/master/doc/well_completions.PNG)
 
 # MS2
 * Export zone/layer info, and well attribute/collections from RMS
