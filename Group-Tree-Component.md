@@ -1,1 +1,1 @@
-to be written
+![](https://github.com/equinor/webviz-subsurface-components/blob/master/doc/group_tree.PNG)
