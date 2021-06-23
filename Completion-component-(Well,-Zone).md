@@ -33,7 +33,10 @@ well zone information for both one model and an ensemble of models.
 # MS3
 * Decide options for using with, colour, sparkline/logline
 
+Demo of each child component is available by running "npm run storybook"
+![](https://github.com/equinor/webviz-subsurface-components/blob/master/doc/well_completions_storybooks.PNG)
 
+Each component also has corresponding tests (XXXX.test.tsx) which cover snapshot tests and user event tests.
 
 
 
