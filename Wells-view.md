@@ -18,4 +18,5 @@
 * As a user I want to be able to see a color legend (part of the template)
 * As a user I want to see at least one log run simultaneously
 * As a user I want to select one or more log runs
+* As a developer I want to use the Json well log format to supply the data
 
