@@ -1,0 +1,21 @@
+# Wells view
+
+## Use cases
+
+* As a user I want to display different logs in different tracks
+* As a user I want to scale track widths
+* As a user I want to edit color scale, line type, line color, fill color, fill style
+* As a user I want to switch between wells, but keep the current visual settings (templates)
+  * Tie templates by name of logs
+* As a user I want to know the units of the log values
+* As a user I want to plot by linear and logarithmic scale
+* As a user I want to see TVD, MD
+* As a user I want to see table of log values at cursor location
+* As a user I want to zoom vertically
+* As a user I want to pan vertically
+* As a user I want to be able to see continuous logs of type linear, interval and point
+* As a user I want to be able to see discrete logs with color, label and code
+* As a user I want to be able to see a color legend (part of the template)
+* As a user I want to see at least one log run simultaneously
+* As a user I want to select one or more log runs
+
