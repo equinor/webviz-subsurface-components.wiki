@@ -1,4 +1,4 @@
-# Wells view
+# Well log viewer
 
 ## Use cases
 
