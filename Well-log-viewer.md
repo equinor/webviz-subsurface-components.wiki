@@ -19,4 +19,5 @@
 * As a user I want to see at least one log run simultaneously
 * As a user I want to select one or more log runs
 * As a developer I want to use the Json well log format to supply the data
+* As a user I want to tie visible ranges between different views (eg. intersection and well log view)
 
