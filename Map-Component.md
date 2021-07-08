@@ -9,7 +9,7 @@ Link to Github Epic [#251](https://github.com/equinor/webviz-subsurface-componen
 ### Wells
 * Well trajectories are encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) with the well name, color and MDs as extra properties. 
   - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/volve_wells.json
-* Well logs are encoded in the [JSON Well Log Format](https://jsonwelllogformat.org/). At the moment of writing, the logs values are per well X,Y. There is work in progress to get the log values per MD.
+* Well logs are encoded in the [JSON Well Log Format](https://jsonwelllogformat.org/). At the moment of writing, the logs values are per well X,Y. There is work in progress to get the log values per MD. Also, because of performance issues, the log values are sent as an array instead of vector, it's work in progress to optimize this and send them as vector.
   - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/volve_logs.json
 ### Faults
 * The faults geometry is encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON), with fault name and color as extra properties.
