@@ -1,6 +1,25 @@
 # Introduction
 Link to Github Epic [#251](https://github.com/equinor/webviz-subsurface-components/issues/251)
 
+# Input data
+## Layers
+### Colormap and hillshading
+* The property map (both the colormap and hillshading layers) are encoded in a PNG, very similarly to [Mapbox Terrain RGB](https://docs.mapbox.com/help/getting-started/mapbox-data/#mapbox-terrain-rgb) or [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/formats.md). The main difference is that the default parameters for encoding/decoding are not the same with Mapbox or Mapzen terrain data. (**TODO**: Add details)
+  - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/propertyMap.png
+### Wells
+* Well trajectories are encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) with the well name, color and MDs as extra properties. 
+  - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/volve_wells.json
+* Well logs are encoded in the [JSON Well Log Format](https://jsonwelllogformat.org/). At the moment of writing, the logs values are per well X,Y. There is work in progress to get the log values per MD.
+  - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/volve_logs.json
+### Faults
+* The faults geometry is encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON), with fault name and color as extra properties.
+  - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/fault_polygons.geojson
+### Pie Chart
+* Custom format for defining position, radius, fractions and properties of piecharts. In short, there is an array of pies, with position (x, y), radius (R) and a bunch of fractions. Each fraction has a value (0-100), and an index (idx) that is used to point to a property in the properties array. Each property will have a color ([r, g, b]) and a label.
+  - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/piechart.json
+### Drawing
+* [Nebula.GL](https://nebula.gl/) is used for the drawing layer, which in turn uses [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) for the drawn elements.
+
 # Suggested milestones for map component
 ## MS1 (similar features as Leaflet map component) 
 * Property maps, drawing order, transparency
