@@ -18,7 +18,6 @@
   https://app.zenhub.com/workspaces/webviz-6049d14351dcf3001bbb6fd1/roadmap
 * Map component presentation
   https://web.microsoftstream.com/video/978bc649-7c11-4a2c-a386-36f5103810fd
-* GitHub documentation for workflow, and contribution
 
 ## Technology resource
 * DeckGL
