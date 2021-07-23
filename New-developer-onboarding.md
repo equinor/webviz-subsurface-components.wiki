@@ -26,4 +26,4 @@
 * Dash
   https://dash.plotly.com/introduction
 * Demo of components by all contributors
-* Domain KT by Knut
+* Domain KT by Knut Midtveit
