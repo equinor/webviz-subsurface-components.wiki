@@ -24,5 +24,7 @@
   https://deck.gl/docs
 * Dash
   https://dash.plotly.com/introduction
+* Equinor Design System
+  https://eds.equinor.com/
 * Demo of components by all contributors
 * Domain KT by Knut Midtveit
