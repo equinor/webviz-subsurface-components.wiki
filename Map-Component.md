@@ -20,6 +20,31 @@ Link to Github Epic [#251](https://github.com/equinor/webviz-subsurface-componen
 ### Drawing
 * [Nebula.GL](https://nebula.gl/) is used for the drawing layer, which in turn uses [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) for the drawn elements.
 
+### Reservoir
+* User stories
+  * Render grid cells
+  * Render grid properties as colors
+  * Render continuous and discrete parameters
+  * Select which layer to render
+     * Efficiently scroll through layers
+  * Select a time instance of a property
+     * Efficiently scroll through time instances
+  * Select which property to render
+  * Apply a color map to properties
+  * Render LGR
+  * Cell face transmissiblity (cell edge coloring)
+  * Well completion property
+  * Flow animation
+  * General use cases (not specific to reservoir layer)
+    * Select realization
+      * Efficiently scroll through instances
+    * Cursor readout
+      * Position X, Y, Z
+      * Position I, J, K
+      * Property value
+    * Scale bar (show screen distance in units)
+    * Color legend
+
 # Suggested milestones for map component
 ## MS1 (similar features as Leaflet map component) 
 * Property maps, drawing order, transparency
