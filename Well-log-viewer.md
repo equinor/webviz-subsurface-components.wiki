@@ -2,7 +2,7 @@
 
 ## Use cases
 
-* As a user I want to display different logs in different tracks
+[x] As a user I want to display different logs in different tracks
 * As a user I want to scale track widths
 * As a user I want to edit color scale, line type, line color, fill color, fill style
 * As a user I want to switch between wells, but keep the current visual settings (templates)
