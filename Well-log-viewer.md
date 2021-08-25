@@ -5,6 +5,7 @@
 - [x] As a user I want to display different logs in different tracks
 - [ ] As a user I want to be able to see discrete logs with color, label and code
 - [ ] Edit templates interactively
+  - [ ] View range
 - [ ] Export / import templates
 - [ ] As a user I want to scale track widths
 - [ ] As a user I want to edit color scale, line type, line color, fill color, fill style
