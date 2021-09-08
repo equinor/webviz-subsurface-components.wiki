@@ -1,5 +1,15 @@
 # Well log viewer
 
+## videx-wellog collaboration meeting
+
+* How do we collaborate with videx team (on bugs and new features)? 
+  * Submit patches upstream?
+  * Submit tickets upstream? 
+  * How much help can we expect?
+* The remaining backlog: https://github.com/equinor/webviz-subsurface-components/wiki/Well-log-viewer. 
+  * The list is ordered by priority. We should discuss the open items, eg. interactive editing of visual settings and storing them as templates.
+* Question: Are there also examples of using videx with several wells, similar to correlation view
+
 ## Use cases
 
 - [x] As a user I want to display different logs in different tracks
