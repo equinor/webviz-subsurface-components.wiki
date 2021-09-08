@@ -6,7 +6,7 @@
   * Submit patches upstream?
   * Submit tickets upstream? 
   * How much help can we expect?
-* The remaining backlog is listed below.
+* The remaining backlog of use cases is listed below.
   * The list is ordered by priority. We should discuss the open items, eg. interactive editing of visual settings and storing them as templates. What should be merged into `videx-wellog` and what should be merged downstream?
 * Question: Are there also examples of using videx with several wells, similar to correlation view?
 
