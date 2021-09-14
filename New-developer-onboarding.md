@@ -26,5 +26,7 @@
   https://dash.plotly.com/introduction
 * Equinor Design System
   https://eds.equinor.com/
+* Equinor Design System Storybook
+  https://eds-storybook-react.azurewebsites.net/?path=/docs/introduction--page
 * Demo of components by all contributors
 * Domain KT by Knut Midtveit
