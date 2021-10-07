@@ -35,6 +35,7 @@ Link to Github Epic [#251](https://github.com/equinor/webviz-subsurface-componen
   * Cell face transmissiblity (cell edge coloring)
   * Well completion property
   * Flow animation
+    * Multiple phase animation 
   * General use cases (not specific to reservoir layer)
     * Select realization
       * Efficiently scroll through instances
