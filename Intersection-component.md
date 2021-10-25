@@ -5,12 +5,13 @@ To story board:
 
 # User stories
 * As geoscientist I like to digitize an arbitrary cross section through the model, and also select a well trajectory that define the cross section
+* As geoscientist I like to see a 3D grid parameter for a given run/realization 
 * As geoscientist I like to see the distribution of an ensemble Horizons and faults across above mentioned cross sections
 * As geoscientist I like to see the Predicted Horizons across above mentioned cross sections
 * As geoscientist I like to see the well markers and zone logs on cross section in order to validate the models 
 * As geoscientist I like to see where the models do not fit to well markers or zonelogs 
 * As geoscientist I like to see where the perforations are in the cross section for a well 
-* As geoscientist I like to see a seismic cube in the background and/or a 3D grid parameter in the background for a given run/realization 
+*  a seismic cube in the background 
 
 # Milestones: 
 Assumptions:
