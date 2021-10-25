@@ -7,15 +7,15 @@ Link to Github Epic [#251](https://github.com/equinor/webviz-subsurface-componen
 - [x] The property map (both the colormap and hillshading layers) are encoded in a PNG, very similarly to [Mapbox Terrain RGB](https://docs.mapbox.com/help/getting-started/mapbox-data/#mapbox-terrain-rgb) or [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/formats.md). The main difference is that the default parameters for encoding/decoding are not the same with Mapbox or Mapzen terrain data. (**TODO**: Add details)
   - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/propertyMap.png
 ### Wells
-* Well trajectories are encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) with the well name, color and MDs as extra properties. 
+- [x] Well trajectories are encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) with the well name, color and MDs as extra properties. 
   - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/volve_wells.json
-* Well logs are encoded in the [JSON Well Log Format](https://jsonwelllogformat.org/) with log curves data.
+- [x] Well logs are encoded in the [JSON Well Log Format](https://jsonwelllogformat.org/) with log curves data.
   - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/volve_logs.json
 ### Faults
-* The faults geometry is encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON), with fault name and color as extra properties.
+- [x] The faults polygon geometry is encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON), with fault name and color as extra properties.
   - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/fault_polygons.geojson
 ### Pie Chart
-* Custom format for defining position, radius, fractions and properties of piecharts. In short, there is an array of pies, with position (x, y), radius (R) and a bunch of fractions. Each fraction has a value (0-100), and an index (idx) that is used to point to a property in the properties array. Each property will have a color ([r, g, b]) and a label.
+- [x] Custom format for defining position, radius, fractions and properties of piecharts. In short, there is an array of pies, with position (x, y), radius (R) and a bunch of fractions. Each fraction has a value (0-100), and an index (idx) that is used to point to a property in the properties array. Each property will have a color ([r, g, b]) and a label.
   - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/piechart.json
 ### Drawing
 * [Nebula.GL](https://nebula.gl/) is used for the drawing layer, which in turn uses [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) for the drawn elements.
@@ -47,21 +47,21 @@ Link to Github Epic [#251](https://github.com/equinor/webviz-subsurface-componen
     * Color legend
 
 # Suggested milestones for map component
-## MS1 (similar features as Leaflet map component) 
-* Property maps, drawing order, transparency
-* Z layer shading, One light source position
-* Well trajectories colored lines, line with specified with  
-* Drawing Polylines (User edit)
-* X,Y and property readout 
+##  MS1 (similar features as Leaflet map component) 
+- [x]  Property maps, drawing order, transparency
+- [x]  Z layer shading, One light source position
+- [x]  Well trajectories colored lines, line with specified with  
+- [x]  Drawing Polylines (User edit)
+- [x]  X,Y and property readout 
 
 
 ## MS2
-* Well logs or completions color the trajectory (line), 
+- [x]  Well logs or completions color the trajectory (line), 
 Drawing order supported, Discrete and scalar logs, color table support transparency 
 * Depth thickmark (major, minor) with label on trajectory line or at angle 
 * Well name and symbol placed at top, bottom, @MD 
-* Pie charts for Production rates and other
-* Well name, MD, TVD, X, Y readout
+- [x]  Pie charts for Production rates and other
+- [x]  Well name, MD, TVD, X, Y readout
 
 ## MS3
 * Realisation selector, avg, sum, etc as backend support (should be generic shared component)
