@@ -4,7 +4,7 @@ Link to Github Epic [#251](https://github.com/equinor/webviz-subsurface-componen
 # Input data
 ## Layers
 ### Colormap and hillshading
-* The property map (both the colormap and hillshading layers) are encoded in a PNG, very similarly to [Mapbox Terrain RGB](https://docs.mapbox.com/help/getting-started/mapbox-data/#mapbox-terrain-rgb) or [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/formats.md). The main difference is that the default parameters for encoding/decoding are not the same with Mapbox or Mapzen terrain data. (**TODO**: Add details)
+- [x] The property map (both the colormap and hillshading layers) are encoded in a PNG, very similarly to [Mapbox Terrain RGB](https://docs.mapbox.com/help/getting-started/mapbox-data/#mapbox-terrain-rgb) or [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/formats.md). The main difference is that the default parameters for encoding/decoding are not the same with Mapbox or Mapzen terrain data. (**TODO**: Add details)
   - Example: https://raw.githubusercontent.com/equinor/webviz-subsurface-components/master/react/src/demo/example-data/propertyMap.png
 ### Wells
 * Well trajectories are encoded in [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) with the well name, color and MDs as extra properties. 
