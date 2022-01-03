@@ -4,6 +4,7 @@
   - [ ] Well log data
   - [ ] Surface properties
   - [ ] Grid properties
+  - [ ] the above data may be scalar or discrete
 
 - [ ] Use (read-only) library of stock color tables
   - [ ] Geological and geophysical domains
@@ -16,8 +17,21 @@
   - [ ] Logarithmic
   - [ ] Nearest (eg. contours)
   - [ ] Continuous/discrete
-  - [ ] Range
+  - [ ] Scalar data Range (often termed min, max)
+  - [ ] Dynamic sampling according to the distribution of data (ref Dashboard)
 
 - [ ] Create custom color tables
-  - [ ] Customize color scale (ie. list of colors)
+  - [ ] Customize color scale (ie. add, delete, change color )
+  - [ ] Edit, delete, create breakpoints
   - [ ] Copy and modify existing color scale
+  - [ ] Change sampling of color table
+
+- [ ] Mapping from scalar data to color 
+  - [ ] Scalar data Range (often termed min, max)
+  - [ ] UNDEF or NAND (Not a Number) will be no color (transparent) 
+
+- [ ] Mapping from discrete data to color 
+Mapping from discrete data to color can be done in two ways. 
+By the index of discrete data (like RMS) (Not all discrete data have index an therefor is a complexity)
+By the name or label of discrete data, may be a better method since matching on name is more robust.
+
