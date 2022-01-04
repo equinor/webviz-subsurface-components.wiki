@@ -1,10 +1,9 @@
 # Color table use cases
 
-- [ ] Show color legends for
+- [ ] Show discrete/continuous color legends for
   - [ ] Well log data
   - [ ] Surface properties
   - [ ] Grid properties
-  - [ ] the above data may be scalar or discrete
 
 - [ ] Use (read-only) library of stock color tables
   - [ ] Geological and geophysical domains
