@@ -42,3 +42,6 @@ By the name or label of discrete data, may be a better method since matching on 
   - [ ] Alternatively transparency varying linearly according to user defined points along colors (like RMS seismic color and transparency)
 
 - [ ] Schema for color tables format
+
+# Color table selector / editor design
+
