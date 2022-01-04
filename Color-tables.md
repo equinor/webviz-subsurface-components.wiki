@@ -37,3 +37,4 @@ Mapping from discrete data to color can be done in two ways.
 By the index of discrete data (like RMS) (Not all discrete data have index an therefor is a complexity)
 By the name or label of discrete data, may be a better method since matching on name is more robust.
 
+- [ ] Schema for color tables format
