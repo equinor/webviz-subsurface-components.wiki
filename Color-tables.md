@@ -3,15 +3,16 @@
 - [ ] Show discrete/continuous color legends for
   - [ ] Well log data
   - [ ] Surface properties
-  - [ ] Grid properties
+  - [ ] Grid properties including blocked well grid values
 
 - [ ] Apply color table to specific layers
   - [ ] Only show color legend for visualized layers
 
 - [ ] Use (read-only) library of stock color tables
-  - [ ] Geological and geophysical domains
+  - [ ] Geological and geophysical domains RMS color table, Epos color table 
   - [ ] Other (eg. d3 library)
 
+Color table features: 
 - [ ] Allow variable number of colors (eg. 3 colors for seismic)
 
 - [ ] Use different sampling methods
