@@ -46,4 +46,4 @@ By the name or label of discrete data, may be a better method since matching on 
 
 # Color table selector / editor design
 
-![Color table selector / editor](https://github.com/hkfb/webviz-subsurface-components/blob/bfe349c5aef1bf2b835b7158467c760d576e59a6/doc/color_tables.drawio.svg)
+![Color table selector / editor](https://github.com/hkfb/webviz-subsurface-components/blob/e4a309b409ef8a88784b15fe35654f432c9ec52c/doc/color_tables.drawio.svg)
