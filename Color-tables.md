@@ -28,6 +28,7 @@ Color table features:
   - [ ] Edit, delete, create breakpoints
   - [ ] Copy and modify existing color scale
   - [ ] Change sampling of color table
+  - [ ] Pick color from screen
 
 - [ ] Mapping from scalar data to color 
   - [ ] Scalar data Range (often termed min, max)
