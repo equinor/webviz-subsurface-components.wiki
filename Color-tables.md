@@ -5,6 +5,9 @@
   - [ ] Surface properties
   - [ ] Grid properties
 
+- [ ] Apply color table to specific layers
+  - [ ] Only show color legend for visualized layers
+
 - [ ] Use (read-only) library of stock color tables
   - [ ] Geological and geophysical domains
   - [ ] Other (eg. d3 library)
