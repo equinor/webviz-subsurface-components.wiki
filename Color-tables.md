@@ -30,7 +30,7 @@
 
 - [ ] Mapping from scalar data to color 
   - [ ] Scalar data Range (often termed min, max)
-  - [ ] UNDEF or NAND (Not a Number) will be no color (transparent) 
+  - [ ] UNDEF or NaN (Not a Number) will be no color (transparent) 
 
 - [ ] Mapping from discrete data to color 
 Mapping from discrete data to color can be done in two ways. 
