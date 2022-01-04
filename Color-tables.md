@@ -32,8 +32,7 @@
   - [ ] Scalar data Range (often termed min, max)
   - [ ] UNDEF or NaN (Not a Number) will be no color (transparent) 
 
-- [ ] Mapping from discrete data to color 
-Mapping from discrete data to color can be done in two ways. 
+- [ ] Mapping from discrete data to color can be done in two ways. 
 By the index of discrete data (like RMS) (Not all discrete data have index an therefor is a complexity)
 By the name or label of discrete data, may be a better method since matching on name is more robust.
 
