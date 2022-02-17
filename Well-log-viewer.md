@@ -1,16 +1,5 @@
-# Well log viewer
-Well log viewer are based on an existing videx-well log component. 
-
-## videx-wellog collaboration meeting
-
-* How do we collaborate with videx team (on bugs and new features)? 
-  * Submit patches upstream?
-  * Submit tickets upstream? 
-  * How much help can we expect?
-* The remaining backlog of use cases is listed below.
-  * The list is ordered by priority. We should discuss the open items, eg. interactive editing of visual settings and storing them as templates. What should be merged into `videx-wellog` and what should be merged downstream?
-
 # General about prioritization for Well Log Viewer
+Well log viewer will prioritize to be able to visualize data in log viewer before exploring all different permutations how data can be visualized in log viewer. Basically priroti
 ## Use cases
 
 
@@ -37,3 +26,15 @@ Well log viewer are based on an existing videx-well log component.
 - [x] As a developer I want to use the Json well log format to supply the data
 - [ ] As a user I want to tie visible ranges between different views (eg. intersection and well log view)(Linked views)
 - [ ] As a user I want to show cursor location between different views (eg. intersection and well log view)
+
+# Well log viewer
+Well log viewer are based on an existing videx-well log component. 
+
+## videx-wellog collaboration meeting
+
+* How do we collaborate with videx team (on bugs and new features)? 
+  * Submit patches upstream?
+  * Submit tickets upstream? 
+  * How much help can we expect?
+* The remaining backlog of use cases is listed below.
+  * The list is ordered by priority. We should discuss the open items, eg. interactive editing of visual settings and storing them as templates. What should be merged into `videx-wellog` and what should be merged downstream?
