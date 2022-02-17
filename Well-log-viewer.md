@@ -1,4 +1,5 @@
 # Well log viewer
+Well log viewer are based on an existing videx-well log component. 
 
 ## videx-wellog collaboration meeting
 
@@ -8,15 +9,16 @@
   * How much help can we expect?
 * The remaining backlog of use cases is listed below.
   * The list is ordered by priority. We should discuss the open items, eg. interactive editing of visual settings and storing them as templates. What should be merged into `videx-wellog` and what should be merged downstream?
-* Question: Are there also examples of using videx with several wells, similar to correlation view?
 
+# General about prioritization for Well Log Viewer
 ## Use cases
 
+
 - [x] As a user I want to display different logs in different tracks
-- [ ] As a user I want to be able to see discrete logs with color, label and code
-- [ ] Edit templates interactively
-  - [ ] View range
-- [ ] Export / import templates
+- [X] As a user I want to be able to see discrete logs with color, label and code
+- [ ] Edit templates interactively (not color editor component will be a shared component with other viewers) 
+  - [ ] Min max scale may be calculated automatically or manually set by the user, both linear and logarithmic scales are supported 
+- [ ] Export / import log view templates
 - [ ] As a user I want to scale track widths
 - [ ] As a user I want to edit color scale, line type, line color, fill color, fill style
 - [x] As a user I want to switch between wells, but keep the current visual settings (templates)
