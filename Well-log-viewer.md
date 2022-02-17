@@ -16,7 +16,7 @@ Well log viewer are based on an existing videx-well log component.
 
 - [x] As a user I want to display different logs in different tracks
 - [X] As a user I want to be able to see discrete logs with color, label and code
-- [ ] Edit templates interactively (not color editor component will be a shared component with other viewers) 
+- [ ] Edit templates interactively (note color editor component will be a shared component with other viewers) 
   - [ ] Min max scale may be calculated automatically or manually set by the user, both linear and logarithmic scales are supported 
 - [ ] Export / import log view templates
 - [ ] As a user I want to scale track widths
