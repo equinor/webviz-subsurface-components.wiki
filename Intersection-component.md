@@ -3,6 +3,49 @@ To Repository:
 To input data format specification: 
 To story board: 
 
+# Use cases discussion Feb 18 2022
+
+* Axes / grid
+  * XYZ
+  * Abscissae
+  * Seismic x/inline
+
+* Data types
+  * Well trajectories
+  * Well markers
+  * Surfaces
+    * Cloud (single polylines)
+    * Uncertainty aggregations (min, max, etc.)
+  * Zones
+  * Faults
+  * 3D grid
+    * Grid lines
+    * Fault lines
+    * Property
+  * Seismic
+    * Samples
+    * Cubic interpolated
+     
+* Readout
+  * 3D grid
+    * Property value
+    * Cell IJK
+  * Seismic
+    * inline/x-line
+  * Well trajectory
+    * MD, TVD
+  * Surfaces
+    * Uncertainty
+    * Aggregations (eg. P90, min, max)
+  
+* Custom style
+  * Fonts, line style, colors
+
+* Custom annotations
+  * Overlays (screen space)
+  * World space
+
+
 # User stories
 * As geoscientist I like to digitize an arbitrary cross section through the model, and also select a well trajectory that define the cross section
 * As geoscientist I like to see a 3D grid parameter for a given run/realization 
