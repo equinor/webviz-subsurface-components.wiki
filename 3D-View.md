@@ -1,4 +1,41 @@
-# Basic 3D view, 3D grid 
+# 3D view of 3D grid 
+## MS1: 3D view of  3D grid 
 - Full grid, Optional grid lines, chosen grid parameter 
 - Filter grid on 1 (one) grid paramter (zone, region, or other parameters)
-- Filter on grid layer, row, column (nice with list of 
+- Filter on grid layer, row, column (nice with list of layers 1-3, 7,9, or slider)
+## MS2: 3D view, 3D grid 
+- Add timesteps and time slider to grid paramters 
+- Add grid fault lines as optional on off 
+## MS3: 3D View with sections of 3D grid 
+- arbitrary line section 
+- Well trajectory defined section 
+- z,Y, Z defined slice 
+- Transparency of grid parameter
+## MS4: 3D view of 3D grid 
+- Grid fault transmissibility (Ref ResInsight) 
+- Value filter on multiple grid parameters (Ref RMS) 
+## MS5: 3D view, 3D grid 
+- Grid perforation (data from perforation view, linked to perforation view 
+- Blocked cells 
+## MS6: 3D view of 3D grid 
+- 3D grid paramter projected on Depth map (or 3D parameter cut by 3D grid)
+## MS7: 3D view of 3D grid 
+- Isosurfaces from 3D grid parameter
+## MS8: 3D view of 3D grid parameter
+- Volume rendering (Maybe not possible ??) 
+
+# 3D view of 3D seismic 
+- inline cross line 
+- arbitrary line (section) 
+- Well section 
+
+
+# 3D view other data
+
+- Wellhead, trajectory, logs, wellpicks
+- Maps (depth with attribute map)
+
+
+
+Discussion: Realization handling, suggest to handle each realization as a separate grid both structure and grid parameters 
+Discussion
