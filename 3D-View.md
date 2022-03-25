@@ -23,6 +23,9 @@
 - Isosurfaces from 3D grid parameter
 ## MS8: 3D view of 3D grid parameter
 - Volume rendering (Maybe not possible ??) 
+## MS9 Pop up window on click on 3D grid 
+- time versus property 
+
 
 # 3D view of 3D seismic 
 - inline cross line 
@@ -38,4 +41,4 @@
 
 
 Discussion: Realization handling, suggest to handle each realization as a separate grid both structure and grid parameters 
-Discussion
+Discussion: Model validation of pressure from RFT pressure data
