@@ -2,6 +2,7 @@
 Main focus are 3D grid of the types that most dynamic simulators can use.
 First priority are corner point grids with straight pillars. 
 
+As a user I like the following features of a 3D viewer. 
 ## MS1: 3D view of  3D grid 
 - Full grid, Optional grid lines, chosen grid parameter (discrete and continuous)  with selected colors with transparency
 - Filter grid on 1 (one) grid parameter (zone, region, or other parameters)
