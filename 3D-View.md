@@ -11,21 +11,28 @@ First priority are corner point grids with straight pillars.
 - Add grid fault lines as optional on off 
 ## MS3: 3D View with sections of 3D grid 
 - arbitrary line section 
-- Well trajectory defined section 
+- Well trajectory defined section (with trajectory displayed)
 - X,Y, Z planes intersection 
-## MS4: 3D view of 3D grid 
+## MS4: 3D view Additional data on sections 
+- Horizons
+- Faults 
+- one well log 
+- well picks
+- Zone from structural model with zone colors. 
+
+## MS5: 3D view of 3D grid 
 - Grid fault transmissibility (Ref ResInsight) 
 - Value filter on multiple grid parameters (Ref RMS) 
-## MS5: 3D view, 3D grid 
+## MS6: 3D view, 3D grid 
 - Grid perforation (data from perforation view, linked to perforation view 
 - Blocked cells 
-## MS6: 3D view of 3D grid 
--  3D parameter cut by 2D depth map )
 ## MS7: 3D view of 3D grid 
+-  3D parameter cut by 2D depth map )
+## MS8: 3D view of 3D grid 
 - Isosurfaces from 3D grid parameter
-## MS8: 3D view of 3D grid parameter
+## MS9: 3D view of 3D grid parameter
 - Volume rendering (Maybe not possible ??) 
-## MS9 Pop up window on click on 3D grid 
+## MS10 Pop up window on click on 3D grid 
 - time versus property 
 
 
