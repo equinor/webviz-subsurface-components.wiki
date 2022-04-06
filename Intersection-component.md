@@ -43,6 +43,12 @@ with options: All realizations in ensemble, Min, Max, Mean, Uncertainty envelope
 # MS3
 * Grid properties and or grid lines for a given realization 
 
+# Notes on colors
+* Colors for discrete data must be mapped to name of Zone or Horizon
+Example: discrete logs (zonelog), discrete grid parameters (Zone paramter), structural model zone should all have same color if name is the same
+If name is missing the color Black shall be used
+If data is undefined color is 100% transparent or not shown. 
+
 # Use cases discussion Feb 18 2022
 
 * Axes / grid
