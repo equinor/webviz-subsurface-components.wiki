@@ -1,7 +1,4 @@
-# Links
-To Repository: 
-To input data format specification: 
-To story board: 
+
 
 
 # User stories
