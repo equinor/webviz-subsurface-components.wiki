@@ -1,7 +1,10 @@
 # Intersection definition
 Intersection are a vertical cut through the 3D space, the cut is defined by a polyline. Hence the geometry of intersection are defined by a series of X,Y coordinates and linear between the XY coordinates. For intersections created from well trajectories or other curving geometries the intersection is still a polyline, hence a resampling of the trajectory. 
 
-Intersections can be shown in 2D and in 3D
+Intersections can be shown in 2D and in 3D.
+In 2D the intersection  Y axis are Depth and X axis are called Abscissa.
+Abscissa are the length along polyline starting a 0 from one end.
+
 
 # User stories for Intersection in 2D
 * As geoscientist I like to digitize an arbitrary cross section (Polyline) through the model, and also select a well trajectory that define the cross section
