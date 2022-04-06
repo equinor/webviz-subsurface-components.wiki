@@ -1,5 +1,6 @@
-# Intersection definition
+# Definitions
 Intersection are a vertical cut through the 3D space, the cut is defined by a polyline. Hence the geometry of intersection are defined by a series of X,Y coordinates and linear between the XY coordinates. For intersections created from well trajectories or other curving geometries the intersection is still a polyline, hence a resampling of the trajectory. 
+In addition there is a vertical range from depth to depth for the intersection. 
 
 Intersections can be shown in 2D and in 3D.
 In 2D the intersection  Y axis are Depth and X axis are called Abscissa.
@@ -8,9 +9,9 @@ Abscissa are the length along polyline starting a 0 from one end.
 
 # User stories for Intersection in 2D
 * As geoscientist I like to digitize an arbitrary cross section (Polyline) through the model, and also select a well trajectory that define the cross section
-* As geoscientist I like to see a 3D grid parameter for a given run/realization 
-* As geoscientist I like to see the distribution of an ensemble Horizons and faults across above mentioned cross sections
-* As geoscientist I like to see the Predicted Horizons across above mentioned cross sections
+* As geoscientist I like to see a 3D grid parameter including grid lines for a given run/realization
+* As geoscientist I like to see the ensemble Horizons and faults across above mentioned cross sections with following options:
+All realizations in ensemble, Min, Max, Mean, Uncertainty envelope
 * As geoscientist I like to see the well markers and zone logs on cross section in order to validate the models 
 * As geoscientist I like to see where the models do not fit to well markers or zonelogs 
 * As geoscientist I like to see where the perforations are in the cross section for a well 
@@ -24,7 +25,8 @@ Assumptions:
 
 
 ## MS1
-* Investigate the use of Deck GL or use https://equinor.github.io/esv-intersection/storybook/master/?path=/story/complete-example--intersection
+* Proposal is to use vtk.js library as we belive this is adantegous compared to the Deck.GL or ESV-Intersection library. (https://equinor.github.io/esv-intersection/storybook/master/?path=/story/complete-example--intersection)
+
 * Link the map digitization of intersection with intersection component 
 Draw on intersection
 * Depth line from ensemble of faulted or not faulted horizons with selected color
