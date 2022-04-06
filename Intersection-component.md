@@ -12,10 +12,11 @@ Abscissa are the length along polyline starting a 0 from one end.
 * As geoscientist I like to see a 3D grid parameter including grid lines for a given run/realization
 * As geoscientist I like to see the ensemble Horizons and faults across above mentioned cross sections with following options:
 All realizations in ensemble, Min, Max, Mean, Uncertainty envelope
-* As geoscientist I like to see the well markers and zone logs on cross section in order to validate the models 
+* As geoscientist I like to see the interpreted well markers and interpreted zone logs on cross section in order to validate the models 
 * As geoscientist I like to see where the models do not fit to well markers or zonelogs 
 * As geoscientist I like to see where the perforations are in the cross section for a well 
-*  a seismic cube in the background 
+* As geoscientist I like to see a seismic on intersection
+* As geoscientist I like to set transparency on grid parameters and seismic and other data in order to see several data objects on the intersection.
 
 # Milestones: 
 Assumptions:
@@ -25,30 +26,28 @@ Assumptions:
 
 
 ## MS1
-* Proposal is to use vtk.js library as we belive this is adantegous compared to the Deck.GL or ESV-Intersection library. (https://equinor.github.io/esv-intersection/storybook/master/?path=/story/complete-example--intersection)
+* Proposal is to use vtk.js library as we belive this is advantageous compared to the Deck.GL or ESV-Intersection library. (https://equinor.github.io/esv-intersection/storybook/master/?path=/story/complete-example--intersection)
 
 * Link the map digitization of intersection with intersection component 
 Draw on intersection
-* Depth line from ensemble of faulted or not faulted horizons with selected color
-* Depth line with Prediction error shadow as dashed line for each Horizon (HUM in prediction mode output)
+* Depth line from ensemble of faulted or not faulted horizons with selected color for each Horizon
+with options: All realizations in ensemble, Min, Max, Mean, Uncertainty envelope
 * Well markers as circles
-* Zonelog 
+* Zonelog as log.
 
 ## MS2
-* Horizons for an ensemble (many runs/realizations) 
 * Seismic cross section for one run/realization, with run selector 
 * Grid properties with time slider for one run/realisation with run selector 
 * MD thickmarks along well 
 
 # MS3
-* Grid properties shown between predicted depth Horizons 
-* Cross section with two way time for Horizons and for wells (require Time depth table for trajectory)
+* Grid properties and or grid lines for a given realization 
 
 # Use cases discussion Feb 18 2022
 
 * Axes / grid
   * XYZ
-  * Abscissae
+  * Abscissa
   * Seismic x/inline
 
 * Data types
