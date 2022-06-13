@@ -7,7 +7,7 @@
 
 1. Fork existing webviz-subsurface-components repo. Remove "webviz" prefix.
 
-2. Mono-repo: see equinor/design-system
+2. Mono-repo: separate packate.json, NPM package and versioning per component. Cf. equinor/design-system
 
 3. Delete unused components, delete old demo
 
