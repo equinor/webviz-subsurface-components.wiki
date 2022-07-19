@@ -7,7 +7,7 @@
 
 ## Training and documentation
 * Webviz component demo
-  https://equinor.github.io/webviz-subsurface-components/
+  https://equinor.github.io/webviz-subsurface-components/storybook-static/?path=/story/deckglmap--default
 * GitHub repository 
   https://github.com/equinor/webviz-subsurface-components
 * GitHub wiki, describing acceptance criteria and respective component milestones in the subsections
