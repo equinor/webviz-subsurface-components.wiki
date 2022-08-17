@@ -1,8 +1,17 @@
 # General about prioritization for Well Log Viewer
-Well log viewer will prioritize to be able to visualize data in log viewer before exploring all different permutations how data can be visualized in log viewer. Basically priroti
-## Use cases
+Well log viewer will prioritize to be able to visualize data in log viewer before exploring all different permutations how data can be visualized in log viewer. 
+- [ ] 
 
+# Well correlation features see sorybook https://equinor.github.io/webviz-subsurface-components/storybook-static/?path=/story/welllogviewer-demo-synclogviewer--default
+- [ ] Show well picks line according to their colour tables 
+- [ ] Have configurable space between each well
+- [ ] Connect well picks lines between wells
+- [ ] Allow sync zoom and pan by different depth index, MD or TVD 
+- [ ] Allow flattening on one or two Horizons (do we need multiple horizon flattening?)
+- [ ] Allow filling between well picks between wells and also optionally filling on top of tracks 
+- [ ] allow extra depth indexes in addition to MD and TVD for example intersection abscissa (VSECT) or grid layer  
 
+# Well log features
 - [x] As a user I want to display different logs in different tracks
 - [X] As a user I want to be able to see discrete logs with color, label and code
 - [ ] Edit templates interactively (note color editor component will be a shared component with other viewers) 
