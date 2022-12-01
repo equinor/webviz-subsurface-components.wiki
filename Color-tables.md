@@ -52,7 +52,7 @@ Color table features:
 
 - [ ] Remove padding between items to reduce space
 - [ ] Auto close sections when opening other sections
-- [ ] Open interpolation settings from "..." button on legend
+- [ ] ~~Open interpolation settings from "..." button on legend~~ - not good for printing
 - [ ] Open domain settings from "..." button on scale
 - [ ] Show drop down icon on legend to indicate drop down menu
 - [ ] Overlap between color scales and labels is masking names of color scales in selection list
