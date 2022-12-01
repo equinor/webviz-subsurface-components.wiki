@@ -55,7 +55,7 @@ Color table features:
 - [ ] Open interpolation settings from "..." button on legend
 - [ ] Open domain settings from "..." button on scale
 - [ ] Show drop down icon on legend to indicate drop down menu
-- [ ] Overlap masking names of color scales in selection list
+- [ ] Overlap between color scales and labels is masking names of color scales in selection list
   - [ ] Shrink color scale
   - [ ] Label eliding
   - [ ] Place label right of scale
