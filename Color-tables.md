@@ -54,7 +54,7 @@ Color table features:
 - [ ] Auto close sections when opening other sections
 - [ ] ~~Open interpolation settings from "..." button on legend~~ - not good for printing
 - [ ] Open domain settings from "..." button on scale
-- [ ] Show drop down icon on legend to indicate drop down menu
+- [ ] ~~Show drop down icon on legend to indicate drop down menu~~ - enough to change the mouse cursor to indicate
 - [ ] Overlap between color scales and labels is masking names of color scales in selection list
   - [ ] Shrink color scale
   - [ ] Label eliding
