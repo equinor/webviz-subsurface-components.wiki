@@ -59,7 +59,7 @@ Color table features:
   - [ ] Shrink color scale
   - [ ] Label eliding
   - [ ] Place label right of scale
-- [ ] Color scale selector: Align label vertically with scale
+- [ ] Color scale selector: Align label vertically with color scales in the list
 - [ ] Too many clicks to open drawers in accordion
   - [ ] Collapse some drawers
 - [ ] Allow opening color settings in a drawer instead of dropping down from legend
