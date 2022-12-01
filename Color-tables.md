@@ -47,3 +47,23 @@ Color table features:
 # Color table selector / editor design
 
 ![Color table selector / editor](https://github.com/hkfb/webviz-subsurface-components/blob/e4a309b409ef8a88784b15fe35654f432c9ec52c/doc/color_tables.drawio.svg)
+
+# UX review - 1 Dec 2022
+
+- [ ] Remove padding between items to reduce space
+- [ ] Auto close sections when opening other sections
+- [ ] Open interpolation settings from "..." button on legend
+- [ ] Open domain settings from "..." button on scale
+- [ ] Show drop down icon on legend to indicate drop down menu
+- [ ] Overlap masking names of color scales in selection list
+  - [ ] Shrink color scale
+  - [ ] Label eliding
+  - [ ] Place label right of scale
+- [ ] Color scale selector: Align label vertically with scale
+- [ ] Too many clicks to open drawers in accordion
+  - [ ] Collapse some drawers
+- [ ] Allow opening color settings in a drawer instead of dropping down from legend
+  - [ ] Create storybook example
+- [ ] Add highlighting when hovering the legend to indicate that it is editable
+- [ ] Add tooltip
+
