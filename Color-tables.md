@@ -50,7 +50,7 @@ Color table features:
 
 # UX review - 1 Dec 2022
 
-- [ ] Remove padding between items to reduce space
+- [ ] Reduce padding between items to reduce space
 - [ ] Auto close sections when opening other sections
 - [ ] ~~Open interpolation settings from "..." button on legend~~ - not good for printing
 - [ ] Open domain settings from "..." button on scale
