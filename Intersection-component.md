@@ -17,6 +17,17 @@ All realizations in ensemble, Min, Max, Mean, Uncertainty envelope
 * As geoscientist I like to see where the perforations are in the cross section for a well 
 * As geoscientist I like to see a seismic on intersection
 * As geoscientist I like to set transparency on grid parameters and seismic and other data in order to see several data objects on the intersection.
+* Global cursor
+  * By MD
+  * By X, Y, Z
+* Scaling
+  * By vertical scaling factor
+  * By TVD, Abscissa, MD range
+* Readout
+  * Coordinates - x, y, z, abscissa, MD, inline, x-line, IJK
+  * Properties
+
+
 
 # Milestones: 
 Assumptions:
