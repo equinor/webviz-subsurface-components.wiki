@@ -41,22 +41,23 @@ Assumptions:
 
 
 ## MS1
-* Proposal is to use vtk.js library as we belive this is advantageous compared to the Deck.GL or ESV-Intersection library. (https://equinor.github.io/esv-intersection/storybook/master/?path=/story/complete-example--intersection)
+* The calculation of intersection between 3D grid and other data objects are a Backend task and outside scope of Webviz 
+* Grid properties and or grid lines 
+* Well trajectory 
 
-* Link the map digitization of intersection with intersection component 
-Draw on intersection
+## MS2
+* Seismic cross section for continuous and categorical properties 
+
+# MS3
+* Well markers (Well picks) with annotation 
+* Well logs as line with colors one log on each side of Well trajectory 
+  Log shown as color, with of line can be selected
+
+# MVS4
 * Depth line from ensemble of faulted or not faulted horizons with selected color for each Horizon
 with options: All realizations in ensemble, Min, Max, Mean, Uncertainty envelope
 * Well markers as circles
 * Zonelog as log.
-
-## MS2
-* Seismic cross section for one run/realization, with run selector 
-* Grid properties with time slider for one run/realisation with run selector 
-* MD thickmarks along well 
-
-# MS3
-* Grid properties and or grid lines for a given realization 
 
 # Notes on colors
 * Colors for discrete data must be mapped to name of Zone or Horizon
