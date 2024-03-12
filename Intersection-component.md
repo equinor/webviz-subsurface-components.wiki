@@ -1,10 +1,11 @@
 # Definitions
-Intersection are a vertical cut through the 3D space, the cut is defined by a polyline. Hence the geometry of intersection are defined by a series of X,Y coordinates and linear between the XY coordinates. For intersections created from well trajectories or other curving geometries the intersection is still a polyline, hence a resampling of the trajectory. 
+Intersection are a vertical cut through the 3D space, the cut is defined by a polyline, defined in X and Y. Hence the geometry of intersection are defined by a series of X,Y coordinates and linear between the XY coordinates. For intersections created from well trajectories or other curving geometries the intersection is still a polyline, hence a resampling of the trajectory. 
 In addition there is a vertical range from depth to depth for the intersection. 
 
 Intersections can be shown in 2D and in 3D.
 In 2D the intersection  Y axis are Depth and X axis are called Abscissa.
 Abscissa are the length along polyline starting a 0 from one end.
+Note that when resample a Well trajectory to a Polyline the corresponding length along trajectory is different that the abscissa since the well is curving while polyline is linear. The lateral length along a well is referd to as VSECT in the RMS application. 
 
 
 # User stories for Intersection in 2D
