@@ -9,24 +9,27 @@ Note that when resample a Well trajectory to a Polyline the corresponding length
 
 
 # User stories for Intersection in 2D
-* As geoscientist I like to digitize an arbitrary cross section (Polyline) through the model, and also select a well trajectory that define the cross section
-* As geoscientist I like to see a 3D grid parameter including grid lines for a given run/realization
+* As geoscientist I like to digitize an arbitrary cross section (Polyline) through the model, other similar uses cases to define intersection are:
+-- As a user I like to select a well trajectory that define the cross section
+-- As a user I like to digitize a polyline and line should snap to well trajectory and optionally also markers 
+
+* As geoscientist I like to see a 3D grid parameter including grid lines for a given realization and timestep 
 * As geoscientist I like to see the ensemble Horizons and faults across above mentioned cross sections with following options:
 All realizations in ensemble, Min, Max, Mean, Uncertainty envelope
 * As geoscientist I like to see the interpreted well markers and interpreted zone logs on cross section in order to validate the models 
-* As geoscientist I like to see where the models do not fit to well markers or zonelogs 
-* As geoscientist I like to see where the perforations are in the cross section for a well 
+* As geoscientist I like to see where the perforations are in the cross section for a well, and be able to filter perforations in time (From datetime to datetime)
 * As geoscientist I like to see a seismic on intersection
 * As geoscientist I like to set transparency on grid parameters and seismic and other data in order to see several data objects on the intersection.
 * Global cursor
-  * By MD
-  * By X, Y, Z
-* Scaling
-  * By vertical scaling factor
-  * By TVD, Abscissa, MD range
+  * By Well, MD (intersection need TVD, Abscissa) 
+  * By X, Y, Z (intersection need TVD, Abscissa) 
+* Control and read vertical and abscissa range from Intersection 
+  * TVD min max (range) 
+  * Abscissa min max (range) 
+  * scaling factor can be calculated from above 
 * Readout
   * Coordinates - x, y, z, abscissa, MD, inline, x-line, IJK
-  * Properties
+  * 3D grid Properties, an other data objects surface name, fault name, well marker name 
 
 
 
